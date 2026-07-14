@@ -1,0 +1,209 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+}
+
+/* MAIN CONTAINER */
+.container {
+  padding: 20px;
+}
+
+/* TABLES */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  margin-top: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+table th {
+  background: #1e293b;
+  color: white;
+  padding: 12px;
+}
+
+table td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+/* BUTTONS */
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+
+  background: #1e293b;
+  color: white;
+
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* INPUTS */
+input,
+select {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* HEADINGS */
+h1,
+h2,
+h3 {
+  color: #1e293b;
+}
+
+/* FORM BOX */
+.form-container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+
+  box-shadow: 0px 0px 10px
+    rgba(0, 0, 0, 0.1);
+}
+
+/* CHART BOX */
+.chart-container {
+  background: white;
+  padding: 20px;
+  margin-top: 30px;
+  border-radius: 10px;
+
+  box-shadow: 0px 0px 10px
+    rgba(0, 0, 0, 0.1);
+}
+
+/* LOGIN PAGE */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  height: 100vh;
+
+  /* SAME COLORS AS PANELS */
+  background: linear-gradient(
+    135deg,
+    #1e293b,
+    #334155
+  );
+}
+
+/* LOGIN CARD */
+.login-box {
+  background: white;
+
+  padding: 40px;
+
+  border-radius: 15px;
+
+  width: 350px;
+
+  text-align: center;
+
+  box-shadow: 0px 0px 25px
+    rgba(0, 0, 0, 0.25);
+}
+
+/* LOGIN TITLE */
+.login-box h2 {
+  margin-bottom: 25px;
+  color: #1e293b;
+}
+
+/* LOGIN INPUTS */
+.login-box input {
+  width: 100%;
+  margin-bottom: 15px;
+
+  padding: 12px;
+
+  border: 1px solid #ccc;
+  border-radius: 5px;
+
+  box-sizing: border-box;
+}
+
+/* LOGIN BUTTON */
+.login-box button {
+  width: 100%;
+  padding: 12px;
+
+  background: #1e293b;
+  color: white;
+
+  border: none;
+  border-radius: 5px;
+
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-box button:hover {
+  background: #334155;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 240px;
+
+  background: #1e293b;
+
+  color: white;
+
+  min-height: 100vh;
+
+  padding: 20px;
+}
+
+/* SIDEBAR BUTTONS */
+.sidebar button {
+  width: 100%;
+
+  margin-bottom: 12px;
+
+  text-align: left;
+
+  background: #334155;
+}
+
+.sidebar button:hover {
+  background: #475569;
+}
+
+/* CARD DESIGN */
+.card {
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 10px;
+
+  box-shadow: 0px 0px 10px
+    rgba(0, 0, 0, 0.1);
+}
+
+/* SESSION BOX */
+.session-box {
+  background: #dbeafe;
+
+  padding: 12px;
+
+  border-radius: 8px;
+
+  font-weight: bold;
+
+  margin-top: 15px;
+}
